@@ -45,6 +45,10 @@ pip install XXXXX
 
 
 
+## URL
+DataStore  
+* https://console.cloud.google.com/datastore/entities;kind=media_tweets;ns=__$DEFAULT$__/query/kind?project=twitter-illust-image-api
 
-
+タスク管理   
+* 
 
