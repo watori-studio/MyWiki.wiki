@@ -15,4 +15,18 @@ Tweepyというライブラリを利用してtwitterデータを取得し、必�
 * Google DataStore
 　→　ユーザのメディアツイートを保存する。ユーザの古いメディアやCloudVisionAPIで解析した(検討中)を格納する。
 
+■ライブラリ
+クライアント
+// 無限スクロール
+yarn add vue-infinite-loading
+// 画像識別AIライブラリ
+yarn add nsfw
+// vuexのstorage保存ライブラリ
+yarn add vuex-persistedstate
+// firebase
+yarn add firebase
+// 環境変数管理ライブラリ
+yarn add @nuxtjs/dotenv
+
+
 
